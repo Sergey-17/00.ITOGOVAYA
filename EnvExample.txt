@@ -1,0 +1,23 @@
+INPUT_DIR=my_films
+AUDIO_FILE=audio_in/music.mp3
+OUTPUT_FILE=output.mp4
+
+# Пакетный режим без GUI: python main.py "D:\путь\к\папке_источнику"
+# В источнике обрабатываются только прямые подпапки; в каждой создаётся {имя_подпапки}.mp4.
+# Параметры FRAME_DURATION, FPS, BACKGROUND_MODE, AUDIO_FILE (общий трек для всех) — из .env.
+
+# Необязательно: полный путь к ffmpeg.exe, если «ffmpeg» не в PATH.
+# По умолчанию MoviePy использует встроенный бинарник imageio-ffmpeg — обложка MP4 использует тот же путь.
+# FFMPEG_BINARY=C:\Apps\ffmpeg\bin\ffmpeg.exe
+
+FRAME_DURATION=4
+FPS=30
+
+# black | white | blur
+BACKGROUND_MODE=black
+PREVIEW_AFTER_RENDER=0
+# Пауза между кадрами превью-слайдшоу, сек (0.35–8), если ещё не сохраняли в window_state.json
+PREVIEW_SLIDESHOW_DELAY_S=2.5
+APPEARANCE_MODE=dark
+
+# Размеры окна и интервал слайдшоу (ползунок) сохраняются в window_state.json при выходе.

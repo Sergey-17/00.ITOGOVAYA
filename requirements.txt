@@ -1,0 +1,5 @@
+moviepy
+imageio-ffmpeg
+Pillow
+python-dotenv
+customtkinter
